@@ -1,3 +1,4 @@
+https://awall.my.id
 # Hi, I'm Isyraq Awwal U. 👋
 
 I'm an Informatics Engineering student at **Universitas Hasanuddin** with a strong interest in **full-stack web development**.
@@ -24,9 +25,6 @@ I'm an Informatics Engineering student at **Universitas Hasanuddin** with a stro
 **Tools & Platforms**<br>
 `Git` `GitHub` `Supabase` `Vercel` `GitHub Pages`
 
-## What I'm Working On
-
-🏙️ **[SemarSight](https://github.com/isyraqawwaluthorid/iconfest-competition)**: turns Semarang's public CCTV feeds into city sensors. A YOLO model reads river conditions and traffic density from each camera, combines them with rainfall data, and raises alerts per district on a live map. Built with Next.js, Supabase and a Python worker.
 
 ## Featured Projects
 
